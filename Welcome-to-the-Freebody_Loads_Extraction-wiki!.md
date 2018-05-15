@@ -10,7 +10,7 @@ For MSC.Patran users, the software has a post-processing tool for creating Freeb
 
 The engineer takes a section where he wants to extract force and moments, he selects the elements from the section and the nodes from which the forces will be extracted. A summation point is given, usually the center of gravity of the section, in which the forces and moments from the nodes will be summed, also a coordinate frame could be provided if the user wants to get the forces in a certain direction.
 
-- picture here
+![Section definition](https://imgur.com/a/84V8KuO)
 
 In the case of an aircraft there are hundreds of load cases for which calculations are performed, these include crash loads, landing conditions and flight maneuvers loads. Because of the high number of sections and load cases, a lot of data will be generated for processing. Patran can output a .dat file for each section, in which for every load case we obtain the forces/moments at each node in the section and the forces/moments in the summation point at the Totals line in the .dat file.
 
